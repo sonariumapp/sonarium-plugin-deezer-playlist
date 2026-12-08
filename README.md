@@ -1,6 +1,6 @@
 # deezer playlists
 
-a read-only playlist import plugin for nuclear. paste a public deezer playlist
+a read-only playlist import plugin for sonarium. paste a public deezer playlist
 link and get its track list as a local playlist.
 
 - reads the public api at `api.deezer.com/playlist/<id>`. no oauth, no account,
@@ -8,13 +8,13 @@ link and get its track list as a local playlist.
 - keeps titles, artists, durations and the playlist cover
 - skips tracks deezer marks unreadable, plus entries without an id or title
 - follows `next` pagination, capped at 1000 tracks
-- tracks are metadata only: nuclear matches them against your streaming
+- tracks are metadata only: sonarium matches them against your streaming
   providers when you play the playlist
 - contacts only `api.deezer.com`, through `api.Http.fetch`
 
 ## install
 
-install **deezer playlists** from the nuclear plugin store. the playlists
+install **deezer playlists** from the sonarium plugin store. the playlists
 provider shows up in the playlist import flow; paste a link there.
 
 ## supported links

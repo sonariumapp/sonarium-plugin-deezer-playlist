@@ -1,7 +1,7 @@
 {
   "name": "nuclear-plugin-deezer-playlist",
-  "version": "1.0.0",
-  "description": "read-only deezer playlist import for nuclear.",
+  "version": "1.0.1",
+  "description": "read-only deezer playlist import for sonarium.",
   "author": "visadaking",
   "license": "AGPL-3.0-only",
   "type": "module",
