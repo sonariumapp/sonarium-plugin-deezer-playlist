@@ -1,0 +1,24 @@
+{
+  "name": "nuclear-plugin-deezer-playlist",
+  "version": "1.0.0",
+  "description": "read-only deezer playlist import for nuclear.",
+  "author": "visadaking",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "live": "node scripts/live-import.mjs"
+  },
+  "nuclear": {
+    "displayName": "Deezer Playlists",
+    "category": "playlists",
+    "icon": {
+      "type": "link",
+      "link": "https://raw.githubusercontent.com/sonariumapp/nuclear-plugin-deezer-playlist/main/assets/icon.svg"
+    },
+    "permissions": [
+      "network"
+    ]
+  }
+}

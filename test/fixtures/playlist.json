@@ -1,0 +1,113 @@
+{
+  "id": 908622995,
+  "title": "  Deezer Test Playlist  ",
+  "description": "A fixture playlist for import tests.",
+  "duration": 834,
+  "public": true,
+  "is_loved_track": false,
+  "collaborative": false,
+  "nb_tracks": 6,
+  "fans": 23110,
+  "link": "https://www.deezer.com/playlist/908622995",
+  "picture": "https://api.deezer.com/playlist/908622995/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/playlist/test/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/playlist/test/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/playlist/test/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/playlist/test/1000x1000-000000-80-0-0.jpg",
+  "checksum": "test-checksum",
+  "tracklist": "https://api.deezer.com/playlist/908622995/tracks",
+  "creation_date": "2014-06-27 12:09:31",
+  "type": "playlist",
+  "tracks": {
+    "data": [
+      {
+        "id": 116348632,
+        "readable": true,
+        "title": "  Hey Jude (Remastered 2015)  ",
+        "title_short": "Hey Jude",
+        "title_version": "(Remastered 2015)",
+        "link": "https://www.deezer.com/track/116348632",
+        "duration": 429,
+        "artist": {
+          "id": 1,
+          "name": "The Beatles",
+          "link": "https://www.deezer.com/artist/1",
+          "type": "artist"
+        },
+        "type": "track"
+      },
+      {
+        "id": 92551068,
+        "readable": true,
+        "title": "What a Wonderful World (Remastered)",
+        "title_short": "What a Wonderful World",
+        "title_version": "(Remastered)",
+        "link": "https://www.deezer.com/track/92551068",
+        "duration": 140,
+        "artist": {
+          "id": 2337,
+          "name": "Louis Armstrong",
+          "link": "https://www.deezer.com/artist/2337",
+          "type": "artist"
+        },
+        "type": "track"
+      },
+      {
+        "id": 366450991,
+        "readable": true,
+        "title": "Nights In White Satin",
+        "title_short": "Nights In White Satin",
+        "title_version": "",
+        "link": "https://www.deezer.com/track/366450991",
+        "duration": 265,
+        "artist": {
+          "id": 4212,
+          "name": "The Moody Blues",
+          "link": "https://www.deezer.com/artist/4212",
+          "type": "artist"
+        },
+        "type": "track"
+      },
+      {
+        "id": 2043943,
+        "readable": false,
+        "title": "Happy Together",
+        "title_short": "Happy Together",
+        "title_version": "",
+        "link": "https://www.deezer.com/track/2043943",
+        "duration": 176,
+        "artist": {
+          "id": 4194,
+          "name": "The Turtles",
+          "link": "https://www.deezer.com/artist/4194",
+          "type": "artist"
+        },
+        "type": "track"
+      },
+      {
+        "readable": true,
+        "title": "Missing Id",
+        "title_short": "Missing Id",
+        "link": "https://www.deezer.com/track/0",
+        "duration": 180,
+        "artist": {
+          "name": "No Id"
+        },
+        "type": "track"
+      },
+      {
+        "id": 777001,
+        "readable": true,
+        "title": "   ",
+        "title_short": "",
+        "link": "https://www.deezer.com/track/777001",
+        "duration": 200,
+        "artist": {
+          "name": "No Title"
+        },
+        "type": "track"
+      }
+    ],
+    "checksum": "test-tracks-checksum"
+  }
+}
